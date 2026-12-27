@@ -1,3 +1,2 @@
 User-agent: *
-Allow: /
-Sitemap: https://so-hvia.github.io/sitemap.xml
+Disallow: /
